@@ -1,0 +1,3 @@
+(executable
+ (name main)
+ (libraries lwt lwt.unix cohttp-lwt-unix websocket-lwt-unix yojson))
